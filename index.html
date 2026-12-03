@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>World Atlases · 15 free atlases of everything</title>
-<meta name="description" content="A free family of 15 atlases: money, cars, media, knowledge, architecture, geology, animals, plants, myths, cards, data storage, history, health, food and sports, with over 280,000 entries and 210,000 recipes.">
+<title>World Atlases · 16 free atlases of everything</title>
+<meta name="description" content="A free family of 16 atlases: money, cars, media, knowledge, architecture, geology, animals, plants, myths, cards, data storage, history, health, food, sports and technology, with over 280,000 entries and 210,000 recipes.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
@@ -54,9 +54,9 @@ footer { border-top: 1px solid var(--border); padding: 26px 20px; text-align: ce
   <nav><a href="#nature">Nature</a><a href="#people">People and culture</a><a href="#made">Made by people</a><a href="#ideas">Knowledge</a><a href="about.html">About</a></nav></header>
 <main>
   <section class="hero">
-    <p class="kicker">Free · No sign-up · 15 atlases</p>
+    <p class="kicker">Free · No sign-up · 16 atlases</p>
     <h1>An atlas of <span class="grad">almost everything</span></h1>
-    <p class="lead">Fifteen free guides to the world, from coins and cars to dinosaurs, gods, recipes and revolutions. Pick an atlas, or type what you are curious about.</p>
+    <p class="lead">Sixteen free guides to the world, from coins and cars to dinosaurs, gods, recipes and revolutions. Pick an atlas, or type what you are curious about.</p>
     <div class="stats" id="stats"></div>
     <div class="find"><input type="search" id="q" placeholder="What are you curious about? e.g. volcano, pizza, Napoleon, poker…" aria-label="Find an atlas" autocomplete="off"></div>
     <div class="tags" id="tags"></div>
@@ -88,12 +88,13 @@ footer { border-top: 1px solid var(--border); padding: 26px 20px; text-align: ce
     ["arch", "https://world-architecture-atlas-zeta.vercel.app/", "🏛️", "World Architecture Atlas", "Skyscrapers, castles, palaces, temples and cathedrals, bridges, stadiums, styles and architects.", "11,000+ entries", "#e6d3a3", "made", "architecture buildings castles palaces skyscrapers churches temples bridges stadiums architects", [["skyline.html", "Tallest buildings"], ["browse.html?kind=castle", "Castles"], ["map.html", "Buildings map"]]],
     ["money", "https://www.worldmoneyatlas.com/", "💰", "World Money Atlas", "Every currency's coins and banknotes, commemoratives, gold and precious metals, crypto and finance.", "Every currency", "#ffd166", "made", "money coins banknotes currency gold silver crypto bitcoin finance collecting", [["index.html#catalogue", "Currency catalogue"], ["metals.html", "Gold and metals"], ["globe.html", "Currency globe"]]],
     ["storage", "https://world-storage-atlas.vercel.app/", "💾", "World Storage Atlas", "Hard drives, SSDs, discs, memory, file systems, databases, cloud storage and data centres.", "600+ entries", "#38bdf8", "made", "storage data computers drives ssd hdd usb disc memory database cloud", [["compare.html", "Compare storage"], ["sizes.html", "How big is it?"], ["guides.html", "Storage guides"]]],
+    ["tech", "https://world-tech-atlas.vercel.app/", "💻", "World Tech Atlas", "Programming languages, software, phones and computers, chips, inventions, AI, robots and the people of tech.", "4,000+ entries", "#3ee0d0", "made", "technology tech computers software apps programming code phones internet ai robots inventions", [["timeline.html", "Tech timeline"], ["browse.html?kind=lang", "Programming languages"], ["browse.html?kind=invention", "Inventions"]]],
     ["know", "https://world-knowledge-atlas.vercel.app/", "🧠", "World Knowledge Atlas", "Countries, languages, science, maths, inventions, philosophy, religions, scientists and thinkers.", "39,000+ entries", "#7c8cff", "ideas", "knowledge countries languages science maths physics chemistry elements philosophy religion inventions", [["elements.html", "Periodic table"], ["metric.html", "Metric system"], ["globe.html", "World explorer"]]]
   ];
   const G = [["nature", "🌍 Nature and the Earth", "Animals, plants and the planet itself."], ["people", "🧑‍🤝‍🧑 People and culture", "History, stories, food, sport, health and play."], ["made", "🛠️ Made by people", "Machines, buildings, money and data."], ["ideas", "💡 Knowledge", "The facts and ideas behind everything else."]];
   const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  $("#stats").innerHTML = [["15", "atlases"], ["280,000+", "entries"], ["210,000+", "recipes"], ["Free", "no sign-up, no paywall"]].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
-  $("#tags").innerHTML = ["Dinosaurs", "Volcanoes", "Pizza", "Football", "Castles", "Gods", "Bitcoin", "Poker", "Vaccines", "Napoleon"].map(t => `<button type="button">${t}</button>`).join("");
+  $("#stats").innerHTML = [["16", "atlases"], ["280,000+", "entries"], ["210,000+", "recipes"], ["Free", "no sign-up, no paywall"]].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+  $("#tags").innerHTML = ["Dinosaurs", "Volcanoes", "Pizza", "Football", "Castles", "Gods", "Bitcoin", "Poker", "Vaccines", "Robots"].map(t => `<button type="button">${t}</button>`).join("");
   const card = a => `<article class="atlas" style="--c:${a[6]}" data-k="${a[0]}"><a class="top" href="${a[1]}"><span class="ic">${a[2]}</span><span><h3>${esc(a[3])}</h3><span class="n">${esc(a[5])}</span></span></a><p>${esc(a[4])}</p><div class="go">${a[9].map(([p, l]) => `<a href="${a[1]}${p}">${esc(l)}</a>`).join("")}</div><a class="open" href="${a[1]}">Open the atlas →</a></article>`;
   function draw(q) {
     const words = (q || "").toLowerCase().split(/\s+/).filter(Boolean);
