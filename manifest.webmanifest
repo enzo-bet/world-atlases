@@ -1,0 +1,19 @@
+{
+  "name": "World Atlases",
+  "short_name": "Atlases",
+  "description": "A free family of 24 atlases: money, cars, media, knowledge, architecture, geology, animals, plants, myths, cards, data storage, history, health, food, sports, technology, fashion, politics, games, weather, music, brands, trades and Pokémon cards, with over 315,000 entries and 210,000 recipes.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0e0d16",
+  "theme_color": "#0e0d16",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
