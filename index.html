@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>World Atlases · 26 free atlases of everything</title>
-<meta name="description" content="A free family of 26 atlases: money, cars, media, knowledge, architecture, geology, animals, plants, myths, cards, data storage, history, health, food, sports, technology, fashion, politics, games, weather, music, brands, trades, Pokémon cards, Magic cards and video games, with over 365,000 entries and 210,000 recipes.">
+<title>World Atlases · 27 free atlases of everything</title>
+<meta name="description" content="A free family of 27 atlases: money, cars, media, knowledge, architecture, geology, animals, plants, myths, cards, data storage, history, health, food, sports, technology, fashion, politics, games, weather, music, brands, trades, Pokémon cards, Magic cards, video games and comics, with over 365,000 entries and 210,000 recipes.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
@@ -58,9 +58,9 @@ footer { border-top: 1px solid var(--border); padding: 26px 20px; text-align: ce
   <nav><a href="#nature">Nature</a><a href="#people">People and culture</a><a href="#made">Made by people</a><a href="#ideas">Knowledge</a><a href="about.html">About</a></nav></header>
 <main>
   <section class="hero">
-    <p class="kicker">Free · No sign-up · 26 atlases</p>
+    <p class="kicker">Free · No sign-up · 27 atlases</p>
     <h1>An atlas of <span class="grad">almost everything</span></h1>
-    <p class="lead">Twenty-six free guides to the world, from coins and cars to dinosaurs, gods, recipes and revolutions. Pick an atlas, or type what you are curious about.</p>
+    <p class="lead">Twenty-seven free guides to the world, from coins and cars to dinosaurs, gods, recipes and revolutions. Pick an atlas, or type what you are curious about.</p>
     <div class="stats" id="stats"></div>
     <div class="find"><input type="search" id="q" placeholder="What are you curious about? e.g. volcano, pizza, Napoleon, poker…" aria-label="Find an atlas" autocomplete="off"></div>
     <div class="tags" id="tags"></div>
@@ -105,10 +105,11 @@ footer { border-top: 1px solid var(--border); padding: 26px 20px; text-align: ce
     ["trades", "https://world-trades-atlas.vercel.app/", "🔨", "World Trades Atlas", "Plumbing, carpentry, electrical work, masonry and welding, hand tools, power tools, building materials, woods, joints and knots.", "1,800+ entries", "#c08457", "made", "trades plumbing carpentry carpenter plumber electrician electrical masonry welding tools hammer saw drill materials brick wood timber screws nails knots joints construction diy", [["timeline.html", "Trades timeline"], ["browse.html?kind=handtool", "Hand tools"], ["browse.html?kind=plumbing", "Plumbing"]]],
     ["know", "https://world-knowledge-atlas.vercel.app/", "🧠", "World Knowledge Atlas", "Countries, languages, science, maths, inventions, philosophy, religions, scientists and thinkers.", "39,000+ entries", "#7c8cff", "ideas", "knowledge countries languages science maths physics chemistry elements philosophy religion inventions", [["elements.html", "Periodic table"], ["metric.html", "Metric system"], ["globe.html", "World explorer"]]],
     ["vg", "https://world-video-game-atlas.vercel.app/", "🕹️", "World Video Game Atlas", "Nearly 9,000 video games with their series, characters and genres, consoles and handhelds, game engines, studios, awards, designers and esports players.", "12,000+ entries", "#a78bfa", "people", "video games gaming consoles playstation xbox nintendo switch handheld arcade characters mario pokemon zelda studios developers publishers esports game engines", [["browse.html?kind=game", "Video games"], ["browse.html?kind=console", "Consoles"], ["timeline.html", "Video game timeline"]]],
+    ["comic", "https://world-comic-book-atlas.vercel.app/", "🦸", "World Comic Book Atlas", "Nearly 1,000 superheroes and villains with their powers, a hero face-off tool, Marvel and DC timelines and multiverses, plus comic series, graphic novels, strips, webcomics, storylines, artists and writers.", "3,000+ entries", "#ffcf2e", "people", "comics comic books superheroes villains superpowers marvel dc spider-man batman superman x-men avengers justice league multiverse spider-verse graphic novels manga webcomics comic strips", [["powers.html", "Superpowers"], ["compare.html", "Compare heroes"], ["marvel.html", "Marvel timeline"], ["dc.html", "DC timeline"]]],
   ];
   const G = [["nature", "🌍 Nature and the Earth", "Animals, plants and the planet itself."], ["people", "🧑‍🤝‍🧑 People and culture", "History, stories, food, sport, health and play."], ["made", "🛠️ Made by people", "Machines, buildings, money and data."], ["ideas", "💡 Knowledge", "The facts and ideas behind everything else."]];
   const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  $("#stats").innerHTML = [["26", "atlases"], ["365,000+", "entries"], ["210,000+", "recipes"], ["Free", "no sign-up, no paywall"]].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+  $("#stats").innerHTML = [["27", "atlases"], ["365,000+", "entries"], ["210,000+", "recipes"], ["Free", "no sign-up, no paywall"]].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
   $("#tags").innerHTML = ["Dinosaurs", "Volcanoes", "Pizza", "Football", "Castles", "Gods", "Bitcoin", "Poker", "Vaccines", "Robots"].map(t => `<button type="button">${t}</button>`).join("");
   const card = a => `<article class="atlas" style="--c:${a[6]}" data-k="${a[0]}"><a class="top" href="${a[1]}"><span class="ic">${a[2]}</span><span><h3>${esc(a[3])}</h3><span class="n">${esc(a[5])}</span></span></a><p>${esc(a[4])}</p><div class="go">${a[9].map(([p, l]) => `<a href="${a[1]}${p}">${esc(l)}</a>`).join("")}</div><a class="open" href="${a[1]}">Open the atlas →</a></article>`;
   function draw(q) {
