@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>World Atlases · 37 free atlases of everything</title>
-<meta name="description" content="A free family of 37 atlases: money, cars, media, knowledge, architecture, geology, animals, plants, myths, cards, data storage, history, health, food, sports, technology, fashion, politics, games, weather, music, brands, trades, Pokémon cards, Magic cards, video games, comics, movies, TV shows, Books, Anime, manga, Schools, Languages, Drinks (18+), Chemistry and physics and Plumbing and Woodworking, with over 435,000 entries and 210,000 recipes.">
+<title>World Atlases · 38 free atlases of everything</title>
+<meta name="description" content="A free family of 38 atlases: money, cars, media, knowledge, architecture, geology, animals, plants, myths, cards, data storage, history, health, food, sports, technology, fashion, politics, games, weather, music, brands, trades, Pokémon cards, Magic cards, video games, comics, movies, TV shows, Books, Anime, manga, Schools, Languages, Drinks (18+), Chemistry, physics and Plumbing and Woodworking and Electrical, with over 435,000 entries and 210,000 recipes.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
@@ -58,9 +58,9 @@ footer { border-top: 1px solid var(--border); padding: 26px 20px; text-align: ce
   <nav><a href="#nature">Nature</a><a href="#people">People and culture</a><a href="#made">Made by people</a><a href="#ideas">Knowledge</a><a href="about.html">About</a></nav></header>
 <main>
   <section class="hero">
-    <p class="kicker">Free · No sign-up · 37 atlases</p>
+    <p class="kicker">Free · No sign-up · 38 atlases</p>
     <h1>An atlas of <span class="grad">almost everything</span></h1>
-    <p class="lead">Thirty-seven free guides to the world, from coins and cars to dinosaurs, gods, recipes and revolutions. Pick an atlas, or type what you are curious about.</p>
+    <p class="lead">Thirty-eight free guides to the world, from coins and cars to dinosaurs, gods, recipes and revolutions. Pick an atlas, or type what you are curious about.</p>
     <div class="stats" id="stats"></div>
     <div class="find"><input type="search" id="q" placeholder="What are you curious about? e.g. volcano, pizza, Napoleon, poker…" aria-label="Find an atlas" autocomplete="off"></div>
     <div class="tags" id="tags"></div>
@@ -116,10 +116,11 @@ footer { border-top: 1px solid var(--border); padding: 26px 20px; text-align: ce
     ["atom", "https://world-atom-atlas.vercel.app/", "⚛️", "World Atom Atlas", "Every chemical element, isotopes, subatomic particles, nearly 2,000 molecules, reactions, laws of physics, forces, units, famous experiments, nuclear power, and over 1,000 chemists and physicists.", "5,500+ entries", "#22d3ee", "knowledge", "chemistry physics atoms elements periodic table isotopes particles electron proton quark higgs molecules compounds reactions laws theories relativity forces units experiments nuclear reactors power plants chernobyl chemists physicists einstein curie", [["browse.html?kind=element", "Elements"], ["browse.html?kind=molecule", "Molecules"], ["browse.html?kind=experiment", "Experiments"]]],
     ["plumb", "https://world-plumbing-atlas.vercel.app/", "🚿", "World Plumbing Atlas", "Sinks, taps, showers, toilets, pipes, valves and pumps, with step-by-step guides to fix a drip, unclog a drain, stop a running toilet and know when to call a plumber.", "349 entries + 8 guides", "#0ea5e9", "knowledge", "plumbing plumber pipes fittings valves pumps taps faucets sinks showers baths toilets drains clogs leaks dripping tap running toilet frozen pipes shut off valve how to guides diy apprenticeship", [["guides.html", "How-to guides"], ["browse.html?kind=fixture", "Fixtures"], ["browse.html?kind=valve", "Valves"]]],
     ["woodwork", "https://world-woodworking-atlas.vercel.app/", "🪚", "World Woodworking Atlas", "Hand tools and saws, woods and timber, joints and crafts like carving and turning, with step-by-step guides to work safely and build a first shelf.", "287 entries + guides", "#d97706", "knowledge", "woodworking carpentry joinery tools saws chisel plane wood timber oak pine hardwood joints dovetail mortise tenon carving woodturning sanding finishing shelf diy how to guides", [["guides.html", "How-to guides"], ["browse.html?kind=wood", "Woods"]]],
+    ["electric", "https://world-electrical-atlas.vercel.app/", "⚡", "World Electrical Atlas", "Plugs, sockets and connectors, cables, switches and breakers, lamps and motors, with safety-first guides to breakers, bulbs, cords and when to call an electrician.", "630 entries + guides", "#facc15", "knowledge", "electrical electrician electricity wiring plugs sockets connectors usb cables wires switches circuit breakers rcd gfci lamps light bulbs led motors safety how to guides", [["guides.html", "How-to guides"], ["browse.html?kind=lamp", "Lamps"]]],
   ];
   const G = [["nature", "🌍 Nature and the Earth", "Animals, plants and the planet itself."], ["people", "🧑‍🤝‍🧑 People and culture", "History, stories, food, sport, health and play."], ["made", "🛠️ Made by people", "Machines, buildings, money and data."], ["ideas", "💡 Knowledge", "The facts and ideas behind everything else."]];
   const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  $("#stats").innerHTML = [["37", "atlases"], ["435,000+", "entries"], ["210,000+", "recipes"], ["Free", "no sign-up, no paywall"]].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+  $("#stats").innerHTML = [["38", "atlases"], ["435,000+", "entries"], ["210,000+", "recipes"], ["Free", "no sign-up, no paywall"]].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
   $("#tags").innerHTML = ["Dinosaurs", "Volcanoes", "Pizza", "Football", "Castles", "Gods", "Bitcoin", "Poker", "Vaccines", "Robots"].map(t => `<button type="button">${t}</button>`).join("");
   const card = a => `<article class="atlas" style="--c:${a[6]}" data-k="${a[0]}"><a class="top" href="${a[1]}"><span class="ic">${a[2]}</span><span><h3>${esc(a[3])}</h3><span class="n">${esc(a[5])}</span></span></a><p>${esc(a[4])}</p><div class="go">${a[9].map(([p, l]) => `<a href="${a[1]}${p}">${esc(l)}</a>`).join("")}</div><a class="open" href="${a[1]}">Open the atlas →</a></article>`;
   function draw(q) {
