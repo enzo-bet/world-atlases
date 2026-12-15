@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>World Atlases · 40 free atlases of everything</title>
-<meta name="description" content="A free family of 40 atlases: money, cars, media, knowledge, architecture, geology, animals, plants, myths, cards, data storage, history, health, food, sports, technology, fashion, politics, games, weather, music, brands, trades, Pokémon cards, Magic cards, video games, comics, movies, TV shows, Books, Anime, manga, Schools, Languages, Drinks (18+), Chemistry, physics, Plumbing, Woodworking and Electrical and Masonry and Welding, with over 435,000 entries and 210,000 recipes.">
+<title>World Atlases · 41 free atlases of everything</title>
+<meta name="description" content="A free family of 41 atlases: money, cars, media, knowledge, architecture, geology, animals, plants, myths, cards, data storage, history, health, food, sports, technology, fashion, politics, games, weather, music, brands, trades, Pokémon cards, Magic cards, video games, comics, movies, TV shows, Books, Anime, manga, Schools, Languages, Drinks (18+), Chemistry, physics, Plumbing, Woodworking, Electrical and Masonry and Welding and Space, with over 435,000 entries and 210,000 recipes.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
@@ -58,9 +58,9 @@ footer { border-top: 1px solid var(--border); padding: 26px 20px; text-align: ce
   <nav><a href="#nature">Nature</a><a href="#people">People and culture</a><a href="#made">Made by people</a><a href="#ideas">Knowledge</a><a href="about.html">About</a></nav></header>
 <main>
   <section class="hero">
-    <p class="kicker">Free · No sign-up · 40 atlases</p>
+    <p class="kicker">Free · No sign-up · 41 atlases</p>
     <h1>An atlas of <span class="grad">almost everything</span></h1>
-    <p class="lead">Forty free guides to the world, from coins and cars to dinosaurs, gods, recipes and revolutions. Pick an atlas, or type what you are curious about.</p>
+    <p class="lead">Forty-one free guides to the world, from coins and cars to dinosaurs, gods, recipes and revolutions. Pick an atlas, or type what you are curious about.</p>
     <div class="stats" id="stats"></div>
     <div class="find"><input type="search" id="q" placeholder="What are you curious about? e.g. volcano, pizza, Napoleon, poker…" aria-label="Find an atlas" autocomplete="off"></div>
     <div class="tags" id="tags"></div>
@@ -119,10 +119,11 @@ footer { border-top: 1px solid var(--border); padding: 26px 20px; text-align: ce
     ["electric", "https://world-electrical-atlas.vercel.app/", "⚡", "World Electrical Atlas", "Plugs, sockets and connectors, cables, switches and breakers, lamps and motors, with safety-first guides to breakers, bulbs, cords and when to call an electrician.", "630 entries + guides", "#facc15", "knowledge", "electrical electrician electricity wiring plugs sockets connectors usb cables wires switches circuit breakers rcd gfci lamps light bulbs led motors safety how to guides", [["guides.html", "How-to guides"], ["browse.html?kind=lamp", "Lamps"]]],
     ["mason", "https://world-masonry-atlas.vercel.app/", "🧱", "World Masonry Atlas", "Bricks and blocks, building stones and concrete, with step-by-step guides to mix mortar, lay bricks, repoint a wall and pour a small concrete pad.", "156 entries + guides", "#ef6c4a", "knowledge", "masonry mason bricklaying bricks blocks stone marble granite concrete cement mortar repointing slab stonemason how to guides", [["guides.html", "How-to guides"], ["browse.html?kind=stone", "Stones"]]],
     ["weld", "https://world-welding-atlas.vercel.app/", "🔥", "World Welding Atlas", "Every welding method from stick and MIG to TIG and laser, plus forging, casting and metalworking, with safety-first guides to protective gear and a first weld.", "178 entries + guides", "#f97316", "knowledge", "welding welder mig tig stick arc welding laser welding soldering brazing metalwork forging casting blacksmith safety helmet how to guides", [["guides.html", "How-to guides"], ["browse.html?kind=welding", "Welding methods"]]],
+    ["space", "https://world-space-atlas.vercel.app/", "🪐", "World Space Atlas", "Planets and moons, famous stars, galaxies and nebulae, the 88 constellations, comets and asteroids, plus space probes, telescopes, rockets, crewed missions and space agencies.", "2,800+ entries", "#818cf8", "knowledge", "space astronomy planets moons stars sun galaxies milky way andromeda nebulae constellations comets asteroids exoplanets space probes voyager mars rovers telescopes hubble james webb rockets apollo iss nasa esa", [["browse.html?kind=planet", "Planets"], ["browse.html?kind=star", "Stars"], ["browse.html?kind=mission", "Missions"]]],
   ];
   const G = [["nature", "🌍 Nature and the Earth", "Animals, plants and the planet itself."], ["people", "🧑‍🤝‍🧑 People and culture", "History, stories, food, sport, health and play."], ["made", "🛠️ Made by people", "Machines, buildings, money and data."], ["ideas", "💡 Knowledge", "The facts and ideas behind everything else."]];
   const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  $("#stats").innerHTML = [["40", "atlases"], ["435,000+", "entries"], ["210,000+", "recipes"], ["Free", "no sign-up, no paywall"]].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+  $("#stats").innerHTML = [["41", "atlases"], ["435,000+", "entries"], ["210,000+", "recipes"], ["Free", "no sign-up, no paywall"]].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
   $("#tags").innerHTML = ["Dinosaurs", "Volcanoes", "Pizza", "Football", "Castles", "Gods", "Bitcoin", "Poker", "Vaccines", "Robots"].map(t => `<button type="button">${t}</button>`).join("");
   const card = a => `<article class="atlas" style="--c:${a[6]}" data-k="${a[0]}"><a class="top" href="${a[1]}"><span class="ic">${a[2]}</span><span><h3>${esc(a[3])}</h3><span class="n">${esc(a[5])}</span></span></a><p>${esc(a[4])}</p><div class="go">${a[9].map(([p, l]) => `<a href="${a[1]}${p}">${esc(l)}</a>`).join("")}</div><a class="open" href="${a[1]}">Open the atlas →</a></article>`;
   function draw(q) {
